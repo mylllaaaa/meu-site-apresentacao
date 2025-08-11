@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site de Apresentação</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Belleza&family=Federo&family=Inter:opsz,wght@14..32,600&family=Italiana&family=Oxygen:wght@300;400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Belleza&family=Federo&family=Inter:opsz,wght@14..32,600&family=Italiana&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Oxygen:wght@300;400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+    <link rel="stylesheet" href="style-media.css">
+    <link rel="stylesheet" href="style-animations.css">
+</head>
+<body>
+    <div class="wrapper-center">
+        <header class="header">
+            <h1 class="header_title">Myllena Medeiros</h1>
+
+            <nav class="header_nav">
+                <input type="checkbox" class="menu-btn hide" id="menu-btn">
+                <label for="menu-btn" class="menu-icon"><span class="nav-icon"></span></label>
+                <ul class="header_menu">
+                    <li><a href="#me">Sobre mim</a></li>
+                    <li><a href="#knowledge">Conhecimentos</a></li>
+                    <li><a href="#projects">Projetos</a></li>
+                    <li><a href="#experience">Experiência</a></li>
+                    <li><a href="#certificates">Cursos</a></li>
+                    <li><a href="#footer">Contato</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <div class="seta seta-nav">
+                <a href="#"><i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+
+            <section class="me grid" id="me">
+                <div class="me_img sm-12 md-6">
+                    <img src="img/myllena.perfil.jpg" alt="Foto de Myllena Medeiros">
+                </div>
+                
+                <article class="me_description  sm-12 md-6">
+                    <h2 class="me_title">Olá!</h2>
+                    <p>Me chamo Myllena de Sousa Medeiros, tenho 20 anos e sou estudante de Ciência da Computação pela Universidade Estadual da Paraíba (UEPB). Gosto de aprender sobre programação e criar projetos, tanto no <strong>front-end</strong> quanto no <strong>back-end</strong>, além de me arriscar um pouco em <strong>bancos de dados</strong>. Atualmente, estou focando em desenvolvimento web e sempre buscando aprender novas tecnologias. Quando não estou codando, gosto de ouvir música, ler livros ou mangás ou jogar um pouco de videogame.</p>
+                </article>
+            </section>
+
+            <section class="knowledge grid" id="knowledge">
+                <header class="knowledge_title sm-12">
+                    <h2>Conhecimentos Técnicos</h2>
+                </header>
+
+                <article class="knowledge-art sm-12">
+                    <div class="knowledge_description">
+                        <p>Ao longo da minha jornada na programação, venho explorando diversas linguagens, ferramentas e conceitos fundamentais para o desenvolvimento de aplicações robustas e eficientes. Tenho experiência com as linguagens <strong>Java</strong>, <strong>HTML</strong>, <strong>CSS</strong> e <strong>JavaScript</strong>, que me permitem atuar tanto no desenvolvimento back-end quanto front-end.</p>
+                        <p>Utilizo o framework <strong>Spring Boot</strong> para criar APIs REST e aplicações web com uma estrutura sólida e escalável. No meu dia a dia, trabalho com ferramentas como <strong>Git/GitHub</strong> para controle de versão, <strong>Visual Studio Code</strong> e <strong>Eclipse</strong> como ambientes de desenvolvimento.</p>
+                        <p>Além disso, possuo uma base sólida em conceitos essenciais da computação, como <strong>Programação Orientada a Objetos (POO)</strong>, <strong>algoritmos</strong>, <strong>estrutura de dados</strong> e sobre <strong>bancos de dados relacionais (SQL) e não relacionais (NoSQL)</strong>, adquiridos por meio de estudos e práticas em projetos acadêmicos e pessoais.</p>
+                    </div>
+                    <div class="knowledge_images-Container">
+                        <div class="know-contentContainer">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" /> 
+                                
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original-wordmark.svg" />
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" />    
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eclipse/eclipse-original.svg" />  
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <section class="projects-initial grid" id="projects">
+                <header class="sm-12">
+                    <h2 class="projects_title">Projetos</h2>
+                </header>
+
+                <article class="sm-12">
+                    <div class="projects_info">
+                        <p class="projects_description">Ao longo da minha jornada na programação, tive a oportunidade de desenvolver projetos que unem criatividade, lógica e tecnologia. Cada um deles representa não apenas um desafio superado, mas também uma chance de colocar em prática meus conhecimentos em desenvolvimento web, design responsivo, APIs e outras tecnologias que venho estudando.</p>
+                        <p class="projects_description">Alguns desses projetos foram realizados com a orientação de professores de diferentes cursos; outros foram trabalhos em grupo, desenvolvidos para disciplinas da universidade; e há ainda aqueles que nasceram como desafios pessoais.</p>
+                        <p class="projects_description">Se quiser conhecer melhor o que sou capaz de construir, clique no botão abaixo e veja com seus próprios olhos os projetos que já realizei!</p>
+                        <a href="projects.html" class="btn btn-projects">Ver projetos</a>
+                    </div>
+                </article>
+            </section>
+
+            <section class="experience grid" id="experience">
+                <header class="experience_title sm-12">
+                    <h2>Experiência</h2>
+                </header>
+
+                <article class="experienceContainer sm-12 md-6">
+                    <header>
+                        <h3>Monitoria em Laboratório de Programação II (Java)</h3>
+                    </header>
+                    <div class="experience__div-description">
+                        <p>Ser monitora da disciplina de Laboratório de Programação II foi uma experiência super enriquecedora! Durante esse período, tive a chance de revisar e aprofundar meus conhecimentos em Java enquanto ajudava colegas a entender melhor os conteúdos da matéria — desde a lógica de programação até a orientação a objetos na prática.</p>
+                        <p>Foi muito legal poder auxiliar nas dúvidas, trocar ideias sobre código e até descobrir jeitos diferentes de resolver os mesmos problemas. Além do lado técnico, também desenvolvi bastante minha paciência, empatia e habilidade de explicar assuntos complexos de forma mais clara. No fim das contas, a monitoria me mostrou que ensinar também é uma ótima forma de aprender.</p>
+                    </div>
+                    <div class="exp-contentContainer">
+                        <div class="experience__div-img">
+                            <img src="img/dia-na-monitoria.jpg" alt="">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="experienceContainer sm-12 md-6">
+                    <header>
+                        <h3>Projeto de Extensão - PROGNITIVE</h3>
+                    </header>
+                    <div class="experience__div-description">
+                        <p>Dar aulas de Programação Orientada a Objetos (POO) com Java para o pessoal do time de robótica do SESI foi uma experiência incrível! Consegui unir duas coisas que gosto: ensinar e programar. A ideia era mostrar que conceitos como classes, objetos, herança e tudo aquilo que parece complicado no começo, na verdade fazem sentido — principalmente quando aplicamos à prática com robôs e projetos reais.</p>
+                        <p>Ver os alunos pegando gosto pela linguagem, fazendo perguntas e colocando a mão no código foi super gratificante. Além de ensinar, também aprendi muito com eles e com a troca que a sala (ou o laboratório!) proporcionou. Foi uma vivência leve, divertida e cheia de aprendizado dos dois lados.</p>
+                    </div>
+                    <div class="exp-contentContainer">
+                        <div class="experience__div-img">
+                            <img src="img/dia-no-prognitive.jpg" alt="">
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <section class="certificates grid" id="certificates">
+                <header class="certificates_title sm-12">
+                    <h2>Cursos & Certificações</h2>
+                </header>
+
+                <article class="certificateContainer sm-12">
+                    <header>
+                        <h3>Curso de Java</h3>
+                    </header>
+                    <div class="cer-containerContent">
+                        <div class="certificate_description">
+                            <p>No curso de Java, aprofundei meus conhecimentos na linguagem e em conceitos como orientação a objetos, estruturas de dados, tratamento de exceções, generics, lambdas e manipulação de arquivos. Também exploramos tópicos mais avançados, como generics, programação funcional com expressões lambda, uso da Stream API e manipulação de arquivos. Além da linguagem em si, conhecemos várias ferramentas e frameworks que são amplamente usados no mercado, como JDBC, JavaFX, Git/GitHub, Spring Boot, JPA/Hibernate, Maven, Spring Data JPA e Spring Data MongoDB.</p>
+                            <p>Ao longo do curso, desenvolvemos atividades práticas e projetos com o acompanhamento do professor, o que tornou o aprendizado mais dinâmico e voltado para situações reais. Foi uma experiência muito enriquecedora tanto para o lado técnico quanto para a lógica de construção de sistemas Java mais robustos e profissionais.</p>
+                        </div>
+                        <div class="certificate_img">
+                            <img src="img/certificado-java.jpg" alt="">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="certificateContainer sm-12">
+                    <header>
+                        <h3>Curso de Desenvolvimento Web</h3>
+                    </header>
+                    <div class="cer-containerContent">
+                        <div class="certificate_description">
+                            <p>Durante este curso de Desenvolvimento Web, estudei HTML e CSS de forma completa, desde os conceitos mais básicos até práticas mais avançadas de layout, responsividade e design moderno. Foi uma ótima base para entender a estrutura e o estilo das páginas web. Ao longo dessa primeira etapa, foram desenvolvidos 9 projetos práticos que me ajudaram a fixar os conhecimentos e aplicar as boas práticas do front-end. Agora estou prestes a começar a próxima fase do curso, que será focada em JavaScript — e estou animada para dar continuidade ao aprendizado e tornar meus projetos ainda mais interativos.</p>
+                        </div>
+                        <div class="certificate_img">
+                            <img src="img/img-cursoweb-still-going.png" alt="">
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <footer class="footer" id="footer">
+        <div class="organizar">
+            <div>
+                <h3>Contato</h3>
+                <ul class="icons">
+                    <li><a href="https://github.com/mylllaaaa"><i class="fa-brands fa-github"></i> https://github.com/mylllaaaa</a></li> 
+                    <li><i class="fa-solid fa-envelope"></i> myllenamed19@gmail.com</li>
+                    <li><i class="fa-solid fa-phone"></i> (83) 98658-6571</li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3>Currículo</h3>
+                
+                <ul class="pdfs">
+                    <li><a href="img/Currículo PT-BR.pdf" download><i class="fa-solid fa-file-pdf"></i></a> / PT - BR</li>
+                    <li><a href="img/Currículo EN-US.pdf" download><i class="fa-solid fa-file-pdf"></i></a> / EN - US</li>
+                </ul>
+            </div>
+        </div>
+        
+        <p>&copy; Myllena Medeiros - myllenamed@gmail.com</p>
+    </footer>
+</body>
+</html>

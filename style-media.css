@@ -1,0 +1,155 @@
+@media screen and (min-width: 46.25em) {
+    .me_img{
+        width: 20em;
+    }
+
+    .grid > .md-6{
+        grid-column: span 6;
+    }
+
+    .knowledge-art{
+        flex-direction: row;
+    }
+
+    .knowledge_images-Container{
+        width: 50%;
+    }
+
+    h1{
+        font-size: 2.5rem;
+    }
+
+    h2{
+        font-size: 1.8rem;
+    }
+
+    p{
+        font-size: 1.125rem;
+    }
+
+    .project_unit{
+        border-bottom: 3px solid var(--title-color);
+        border-right: 3px solid var(--title-color);
+    }
+
+    .project_Container{
+        flex-direction: row;
+    }
+
+    .project__description{
+        padding-right: 1.5em;
+    }
+
+    .project__img{
+        margin: auto;
+    }
+
+    .right{
+        border-left: 3px solid var(--title-color);
+        border-right: none;
+    }
+
+    .right div:last-of-type{
+        order: 1;
+    }
+
+    .right div:first-of-type{
+        order: 2;
+        padding-right: 0;
+        padding-left: 1.5em;
+    }
+
+    .organizar, .organizar .pdfs{
+        flex-direction: row;
+        justify-content: space-around;
+    }
+} 
+
+@media screen and (min-width: 60.15em) {
+    .me{
+        background-image: url(img/imagem-baixo.svg);
+    }
+    
+    .header_menu{
+        position: static;
+        max-height: initial;
+        background-color: initial;
+        font-size: .8rem;
+    }
+
+    .menu-icon, .menu-btn{
+        display: none;
+    }
+
+    .header-menu a{
+        padding: 1rem;
+    }
+
+    .header_menu li{
+        display: inline-block;
+    }
+}
+
+@media screen and (min-width: 87.5em) {
+    .seta-nav{
+        left: 2em;
+        bottom: 2em;
+        font-size: 2.5em;
+        opacity: 1;
+    }
+}
+
+.experienceContainer{
+    container: experience_container / inline-size;
+}
+
+@container experience_container (min-width: 46.25em){
+    .experience__div-img img{
+        height: auto;
+    }
+
+    .experience__div-img{
+        flex: 0 0 25%;
+    }
+}
+
+.certificateContainer{
+    container: certificate_container / inline-size;
+}
+
+@container certificate_container (min-width: 46.25em){
+    .cer-containerContent{
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    .certificate_img img{
+        height: auto;
+    }
+
+    .certificate_img{
+        flex: 0 0 40%;
+    }
+}
+
+.knowledge_images-Container{
+    container: knowledge_images_container / inline-size;
+}
+
+@container knowledge_images_container (min-width: 46.25em){
+    .know-contentContainer img{
+        height: auto;
+        flex: 0 0 25%;
+    }
+}
+
+.project_Container{
+    container: project_curso_container / inline-sizr;
+}
+
+@container project_curso_container (min-width: 46.25em){
+    .project__img img, video{
+        height: auto;
+        flex: 0 0 25%;
+    }
+}
